@@ -3,6 +3,7 @@ const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
 const cors = require("cors"); // THÊM DÒNG NÀY
+app.use(cors()); // Cấp phép cho mọi tên miền được vào lấy dữ liệu
 
 app.use(cors({ origin: "*" }));
 app.use(express.json());
